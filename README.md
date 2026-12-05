@@ -29,8 +29,9 @@ An interactive command-line penetration test report generator built in Python. *
 ## Installation
 
 1. **Clone or download the repository:**
+
    ```bash
-   git clone https://github.com/<your-username>/AuditDraft.git
+   git clone https://github.com/Soubhi-Marwane/AuditDraft.git
    cd AuditDraft
    ```
 
@@ -56,33 +57,44 @@ An interactive command-line penetration test report generator built in Python. *
 ## Usage
 
 ### Basic Interactive Run
+
 Run the script and follow the prompts in your terminal:
+
 ```bash
-python auditdraft.py
+python AuditDraft.py
+```
+
+OR:
+
+```bash
+py AuditDraft.py
 ```
 
 By default, the generated PDF is saved in the current working directory as:
+
 ```text
 <project_name>_pentest_report.pdf
 ```
 
 ### Command-Line Options
 
-| Flag | Description | Default |
-| :--- | :--- | :--- |
-| `-o`, `--output-dir` | Directory where the generated PDF report will be saved | Current directory (`.`) |
-| `--filename` | Custom filename for the output PDF | `<project-name>_pentest_report.pdf` |
-| `--version` | Show the tool version and exit | — |
-| `-h`, `--help` | Display help message and available options | — |
+| Flag                 | Description                                            | Default                             |
+| :------------------- | :----------------------------------------------------- | :---------------------------------- |
+| `-o`, `--output-dir` | Directory where the generated PDF report will be saved | Current directory (`.`)             |
+| `--filename`         | Custom filename for the output PDF                     | `<project-name>_pentest_report.pdf` |
+| `--version`          | Show the tool version and exit                         | —                                   |
+| `-h`, `--help`       | Display help message and available options             | —                                   |
 
 ### Examples
 
 Save the report into a dedicated `reports/` folder:
+
 ```bash
 python auditdraft.py -o ./reports
 ```
 
 Specify both a custom output directory and filename:
+
 ```bash
 python auditdraft.py -o ./reports --filename acme_web_audit.pdf
 ```
@@ -94,7 +106,7 @@ python auditdraft.py -o ./reports --filename acme_web_audit.pdf
 When launched, **AuditDraft** walks through:
 
 1. **Engagement Details:** Project name, client/organization, tester/team name, assessment type, start date, and end date.
-2. **Narrative Sections:** In-scope assets, executive summary, methodology, and limitations/assumptions *(press `Enter` on an empty line to finish multi-line inputs)*.
+2. **Narrative Sections:** In-scope assets, executive summary, methodology, and limitations/assumptions _(press `Enter` on an empty line to finish multi-line inputs)_.
 3. **Findings Entry:** Specify the number of findings, then enter each finding's title, severity (`1–5`), affected asset/endpoint, description, business/technical impact, remediation recommendation, optional evidence, and optional references.
 
 ---
